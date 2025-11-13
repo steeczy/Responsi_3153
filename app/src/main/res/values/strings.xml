@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_about">About</string>
+
+    <string name="about_name">Nama: Steven Herlambang Masugi</string>
+    <string name="about_nim">NIM: 24.12.3153</string>
+    <string name="hint_judul">Judul Catatan</string>
+    <string name="hint_isi">Isi Catatan</string>
+    <string name="label_prioritas">Prioritas</string>
+    <string name="prio_penting">Penting</string>
+    <string name="prio_normal">Normal</string>
+    <string name="prio_rendah">Rendah</string>
+    <string name="simpan">Simpan</string>
+    <string name="error_kosong">Judul dan Isi tidak boleh kosong</string>
+
+    <string name="label_prioritas_detail">Prioritas: %s</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
